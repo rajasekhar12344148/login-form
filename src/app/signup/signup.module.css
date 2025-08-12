@@ -1,0 +1,37 @@
+.container{
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 10px red;
+    border: none;
+    width: 250px;
+    height: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: auto;
+    margin-top: 170px;
+    padding: 20px;
+    padding-top: 10px;
+    background-color:lightgray;
+
+}
+.reset{
+    color:red;
+}
+.input{
+    border-radius: 5px;
+    box-shadow: 0 0 5 px lightblue;
+    border: none;
+    padding:5px;
+    width: 200px;
+
+}
+.button{
+    padding:5px;
+    border-radius: 5px;
+    background: linear-gradient(120deg,red,violet);
+    box-shadow: 0 0  5px red;
+    border: none;
+}

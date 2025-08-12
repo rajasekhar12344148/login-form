@@ -1,0 +1,51 @@
+.container{
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: lightblue;
+    box-shadow: 0 0 10px lightblue;
+    border: none;
+    width: 350px;
+    height: 400px;
+    text-align: center;
+    margin: auto;
+    margin-top: 150px;
+    display: flex;          /* enable flexbox */
+    flex-direction: column; /* stack items vertically */
+    align-items: center;    /* center horizontally */
+    gap: 1px;       
+    
+ }
+.login{
+    color:red;
+}
+.input{
+padding: 5px; 
+border-radius:5px;
+box-shadow: 0 0 5px lightblue;
+border: none;
+width: 200px;
+
+}
+.button{
+    padding: 5px;
+    width: 220px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px red;
+    border: none;
+    background: linear-gradient(110deg, violet,red);
+}
+.forget{
+    text-decoration: none;
+    position: relative;
+    right:48px;
+    
+}
+.sign{
+    text-decoration: none;
+    font-size: 16px;
+
+}
+.register{
+    text-decoration: none;
+    margin: 5px;
+}
