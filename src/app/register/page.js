@@ -6,7 +6,7 @@ export default function Register(){
     <div className={Styles.container}>
         
         <form className={Styles.form}>
-          <h2>STUDENT REGISTRATION FORM</h2>
+          <h2 className={Styles.head}>STUDENT REGISTRATION FORM</h2>
             
             <label>Roll no:</label>
             <input type="number"/>

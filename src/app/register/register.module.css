@@ -2,7 +2,7 @@
     background-color: lightblue;
     border: 1px solid black;
     width: 600px;
-    height: 1000px;
+    height: 1200px;
     border-radius: 10px;
     box-shadow: 0 0 20px lightblue ;
     border: none;
@@ -20,12 +20,14 @@ margin-top: 5px;
 
 }
 .form>*{
-    margin-bottom: 32px;
+    margin-bottom: 43px;
     border-radius: 5px;
     height: 20px;
+    color: black;
+
 }
 .submit{
-    padding: 5px;
+    padding: 7px;
     border-radius: 3px;
     border: none;
     background: linear-gradient(90deg,red,violet);
@@ -40,4 +42,9 @@ margin-top: 5px;
     background: linear-gradient(90deg,red,violet);
     position: relative;
     right: 50px;
+}
+.head{
+    color: red;
+    font-size: 30px;
+
 }
